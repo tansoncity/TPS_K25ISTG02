@@ -32,7 +32,39 @@ Transform:
   - {fileID: 5620192286948369678}
   - {fileID: 7403476123074721683}
   - {fileID: 389468920724927646}
+  - {fileID: 3529514407461054240}
   m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4511453282268591183
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3529514407461054240}
+  m_Layer: 0
+  m_Name: AimedTarget
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3529514407461054240
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4511453282268591183}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: 0.70710707, z: -0, w: 0.70710653}
+  m_LocalPosition: {x: -10.500001, y: 1.623, z: -0.49799585}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1993028466983778788}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &5523063716542629944
 GameObject:
@@ -373,6 +405,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6856798226069715094, guid: d2000deac7d814915a70d0a23e1d4e06, type: 3}
+      propertyPath: _tpsCamera
+      value: 
+      objectReference: {fileID: 955481722465646103}
+    - target: {fileID: 6856798226069715094, guid: d2000deac7d814915a70d0a23e1d4e06, type: 3}
+      propertyPath: _targetMarker
+      value: 
+      objectReference: {fileID: 3529514407461054240}
     - target: {fileID: 8709784000637094217, guid: d2000deac7d814915a70d0a23e1d4e06, type: 3}
       propertyPath: m_Name
       value: Player
